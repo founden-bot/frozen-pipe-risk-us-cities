@@ -1,0 +1,270 @@
+freeze_rank,city,state,population,nights_below_32f,nights_below_20f,nights_below_10f,nights_below_0f,avg_winter_low_f,median_first_night_20f,median_last_night_20f,median_first_frost_32f,median_last_frost_32f,noaa_station_id,noaa_station_name,station_distance_km,median_year_built,share_homes_built_before_1970,share_owner_occupied,facts_read_on,page
+1,Fargo,ND,136285,172.4,107.6,71,41.7,3.9,10-31,04-11,09-30,05-10,USW00014914,Fargo Hector Intl Ap,6.7,1991,0.243,0.437,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fargo-nd
+2,Sioux Falls,SD,209289,162,90.4,49.6,24.9,11.5,11-04,04-04,10-06,05-01,USW00014944,Sioux Falls,5.2,1993,0.25,0.595,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sioux-falls-sd
+3,Rochester,MN,123624,155.8,86.4,50.1,25.5,10.4,11-05,04-02,10-06,04-30,USW00014925,Rochester Intl Ap,12.3,1989,0.286,0.651,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/rochester-mn
+4,Pueblo,CO,111166,165,84.1,27.8,6.4,16.8,11-04,03-27,10-09,04-30,USW00093058,Pueblo Mem Ap,9.4,1965,0.551,0.614,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pueblo-co
+5,Minneapolis,MN,428579,147.3,81.8,46,22.1,12.2,11-13,03-29,10-18,04-23,USW00014922,Minneapolis-St Paul Intl Ap,9.1,1951,0.64,0.477,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/minneapolis-mn
+6,St. Paul,MN,307465,145.6,80.5,44.4,19.6,12.1,11-12,03-28,10-16,04-24,USW00014927,St Paul Dwtn Ap,4.2,1952,0.684,0.529,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/saint-paul-mn
+7,Green Bay,WI,106311,152.3,76.1,39.9,19.2,14.1,11-17,03-29,10-09,04-30,USW00014898,Green Bay,10.2,1971,0.48,0.579,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/green-bay-wi
+8,Madison,WI,285300,146.9,71.4,35.6,15.8,15,11-13,03-30,10-10,05-01,USW00014837,Madison Dane Co Rgnl Ap,9,1980,0.378,0.46,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/madison-wi
+9,Lincoln,NE,300619,142.8,68.7,29.4,10.1,17,11-08,03-27,10-13,04-24,USW00014939,Lincoln Ap,8.6,1982,0.339,0.561,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lincoln-ne
+10,Colorado Springs,CO,493554,159.7,68.1,18.4,4.1,19.1,11-04,04-01,10-08,05-03,USW00093037,Colorado Springs Muni Ap,9,1986,0.229,0.609,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/colorado-springs-co
+11,Ann Arbor,MI,122925,149.5,63.9,27.5,10.9,17.6,11-10,04-02,10-04,05-08,USW00094889,Ann Arbor Muni Ap,5.9,1971,0.482,0.455,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/ann-arbor-mi
+12,Joliet,IL,151837,141.5,61.7,30.5,13.6,17.8,11-12,03-24,10-13,04-28,USW00004808,Chicago Aurora Muni Ap,39.6,1985,0.389,0.737,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/joliet-il
+13,Greeley,CO,114363,152.7,61.7,19.5,5.5,18.4,11-06,03-26,10-08,05-02,USC00053553,Greeley Unc,6.5,1985,0.273,0.609,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/greeley-co
+14,Denver,CO,729019,155.7,61.5,19.3,5,18.2,11-06,03-29,10-08,05-04,USW00023062,Denver-Stapleton,1,1975,0.438,0.488,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/denver-co
+15,Aurora,CO,403130,155.7,61.5,19.3,5,18.2,11-06,03-29,10-08,05-04,USW00023062,Denver-Stapleton,14.1,1985,0.136,0.624,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/aurora-co
+16,Thornton,CO,146689,155.7,61.5,19.3,5,18.2,11-06,03-29,10-08,05-04,USW00023062,Denver-Stapleton,18.5,1997,0.086,0.714,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/thornton-co
+17,Arvada,CO,121873,155.7,61.5,19.3,5,18.2,11-06,03-29,10-08,05-04,USW00023062,Denver-Stapleton,25.2,1979,0.27,0.753,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/arvada-co
+18,Westminster,CO,115302,155.7,61.5,19.3,5,18.2,11-06,03-29,10-08,05-04,USW00023062,Denver-Stapleton,20.9,1987,0.126,0.619,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/westminster-co
+19,Rockford,IL,147486,135.8,61.1,29.7,11.5,17.5,11-19,03-21,10-17,04-24,USW00094822,Rockford Gtr Rockford Ap,7.7,1963,0.603,0.549,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/rockford-il
+20,Aurora,IL,180710,133.9,59.8,26.3,8.9,18.8,11-21,03-20,10-19,04-25,USW00094892,Chicago W Chicago Dupage Ap,15.1,1987,0.321,0.664,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/aurora-il
+21,Naperville,IL,153124,133.9,59.8,26.3,8.9,18.8,11-21,03-20,10-19,04-25,USW00094892,Chicago W Chicago Dupage Ap,18,1990,0.109,0.748,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/naperville-il
+22,Elgin,IL,114701,133.9,59.8,26.3,8.9,18.8,11-21,03-20,10-19,04-25,USW00094892,Chicago W Chicago Dupage Ap,17,1977,0.408,0.719,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/elgin-il
+23,Albany,NY,101317,135.7,59.8,23.5,6.8,18.7,11-20,03-26,10-15,04-27,USW00014735,Albany Intl Ap,9.1,1949,0.695,0.382,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/albany-ny
+24,Fort Collins,CO,170924,150,59.7,17.4,4.4,19.1,11-05,03-27,10-07,05-02,USC00053005,Ft Collins,3.6,1992,0.152,0.516,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fort-collins-co
+25,Springfield,MA,154888,143.6,59.7,22.8,6.6,18.3,11-14,03-28,10-08,05-03,USW00014775,Westfield Barnes Muni Ap,15.1,1952,0.725,0.496,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/springfield-ma
+26,Lansing,MI,114336,142.5,59.3,24.7,8.4,19.6,11-20,03-29,10-13,05-01,USW00014836,Lansing Capital City Ap,7.6,1959,0.652,0.538,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lansing-mi
+27,Des Moines,IA,213096,127.9,59.2,28.4,10.4,17.1,11-14,03-20,10-20,04-18,USW00014933,Des Moines Intl Ap,5.6,1961,0.585,0.605,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/des-moines-ia
+28,Omaha,NE,489265,131,57.7,27,9.7,17.9,11-12,03-20,10-18,04-16,USW00094918,Omaha #1,10.4,1973,0.457,0.574,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/omaha-ne
+29,Worcester,MA,211286,129.7,53.3,18.1,3.8,19.8,11-25,03-25,10-21,04-23,USW00094746,Worcester,5.4,1951,0.664,0.428,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/worcester-ma
+30,Milwaukee,WI,563531,122.8,52.4,21.7,6.6,20.1,11-27,03-16,10-29,04-19,USW00014839,Milwaukee Mitchell Ap,13.1,1953,0.752,0.418,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/milwaukee-wi
+31,Grand Rapids,MI,200117,133.1,52.3,18.6,4.4,20.9,11-27,03-25,10-20,04-29,USW00094860,Grand Rapids,11.7,1953,0.682,0.54,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/grand-rapids-mi
+32,Manchester,NH,116386,129.1,52.1,18.7,3.9,19.9,11-28,03-19,10-19,04-21,USW00014710,Manchester Ap,6.2,1966,0.532,0.487,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/manchester-nh
+33,Sterling Heights,MI,134342,129.4,51.8,18.8,4.2,20.2,11-24,03-27,10-24,04-30,USW00014804,Mt Clemens Ang Base,17.6,1977,0.291,0.758,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sterling-heights-mi
+34,Bend,OR,106926,181.2,50.1,11.1,3.3,24.6,10-26,04-09,09-14,06-09,USW00024230,Redmond Ap,25.8,2001,0.093,0.617,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/bend-or
+35,Boulder,CO,106803,138.2,47.7,13.8,3.9,21.6,11-03,04-02,10-05,05-06,USC00050848,Boulder,3.8,1977,0.349,0.472,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/boulder-co
+36,Lynn,MA,103489,126.1,46.9,14.5,2.7,22.1,11-28,03-19,10-17,04-24,USW00054733,Beverly Muni Ap,12.8,1946,0.707,0.481,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lynn-ma
+37,Waterbury,CT,115908,129,46.6,15.1,3.6,21.1,11-22,03-18,10-16,04-26,USW00054788,Meriden Markham Muni Ap,18.2,1959,0.616,0.472,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/waterbury-ct
+38,Lowell,MA,120418,122.7,45.4,13.9,2.4,21.7,11-29,03-18,10-21,04-21,USW00094723,Lawrence Muni Ap,17.9,1953,0.642,0.432,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lowell-ma
+39,Dearborn,MI,106377,119.5,44.8,15.5,3.6,21.8,11-29,03-19,10-27,04-20,USW00094847,Detroit Metro Ap,13.4,1952,0.776,0.684,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/dearborn-mi
+40,Akron,OH,189664,117.9,44.4,16.4,3.7,23.4,11-27,03-22,10-28,04-24,USW00014813,Akron Fulton Intl Ap,6.8,1954,0.73,0.507,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/akron-oh
+41,Toledo,OH,265638,117.6,43.9,16.2,4.4,22.6,11-27,03-19,10-27,04-20,USW00004848,Toledo Metcalf Fld,14.2,1955,0.706,0.533,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/toledo-oh
+42,Hartford,CT,122129,120.8,43.6,14.3,2.1,22.8,12-01,03-14,10-26,04-17,USW00014752,Hartford Brainard Fld,4.2,1951,0.723,0.257,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/hartford-ct
+43,Brockton,MA,105788,116.5,43.6,12.3,2.5,21.9,11-29,03-20,10-24,04-19,USW00014753,Blue Hill Lcd,16.2,1960,0.675,0.574,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/brockton-ma
+44,Quincy,MA,103434,116.5,43.6,12.3,2.5,21.9,11-29,03-20,10-24,04-19,USW00014753,Blue Hill Lcd,10.2,1958,0.58,0.452,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/quincy-ma
+45,Chicago,IL,2721308,106.3,41.2,16.1,4.3,22.3,11-29,03-11,10-31,04-11,USW00014819,Chicago Midway Ap,8.3,1953,0.675,0.46,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chicago-il
+46,Detroit,MI,645705,112.5,41,12.4,1.7,22.2,12-01,03-19,10-31,04-21,USW00014822,Detroit City Ap,8.1,1947,0.856,0.503,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/detroit-mi
+47,Warren,MI,137686,112.5,41,12.4,1.7,22.2,12-01,03-19,10-31,04-21,USW00014822,Detroit City Ap,9.6,1965,0.673,0.711,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/warren-mi
+48,Topeka,KS,125467,113.9,39.9,13.3,2.7,22.7,11-22,03-10,10-23,04-12,USW00013996,Topeka Asos,7.4,1967,0.537,0.59,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/topeka-ks
+49,Allentown,PA,127138,118.1,39.6,9.9,1.2,23.9,11-29,03-14,10-24,04-20,USW00014737,Allentown Lehigh Vly Intl Ap,6.7,1952,0.714,0.432,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/allentown-pa
+50,New Bedford,MA,101318,123.1,38.4,9.6,1.3,22.8,11-25,03-20,10-15,04-29,USW00094726,New Bedford Muni Ap,2.7,1938,0.755,0.403,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/new-bedford-ma
+51,Indianapolis,IN,891484,105.5,37.3,13.3,3.3,23.8,11-28,03-13,10-26,04-15,USW00093819,Indianapolis,13.8,1973,0.467,0.56,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/indianapolis-in
+52,Fishers,IN,103986,105.9,36.8,13.3,3.4,23.8,11-29,03-11,10-29,04-12,USW00053842,Indianapolis Eagle Creek Ap,31.8,2002,0.025,0.762,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fishers-in
+53,Carmel,IN,103606,105.9,36.8,13.3,3.4,23.8,11-29,03-11,10-29,04-12,USW00053842,Indianapolis Eagle Creek Ap,20.1,1998,0.097,0.743,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/carmel-in
+54,Overland Park,KS,202893,101,36.5,11.9,2.4,24,11-25,03-08,10-29,04-08,USW00003967,Olathe Johnson Co Executive Ap,6.1,1989,0.231,0.605,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/overland-park-ks
+55,Olathe,KS,149035,101,36.5,11.9,2.4,24,11-25,03-08,10-29,04-08,USW00003967,Olathe Johnson Co Executive Ap,7.8,1994,0.108,0.748,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/olathe-ks
+56,Pittsburgh,PA,307668,105.8,36.2,9.8,1.1,24.8,12-01,03-17,10-28,04-18,USW00014762,Pittsburgh Allegheny Co Ap,10.5,1942,0.763,0.477,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pittsburgh-pa
+57,Independence,MO,121629,96.3,36.2,11.5,1.8,24.8,11-28,03-07,10-29,04-07,USW00053879,Lees Summit Muni Ap,14.3,1967,0.548,0.609,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/independence-mo
+58,Columbia,MO,130900,101.1,34.8,11.3,2.6,25.2,11-27,03-07,10-29,04-07,USW00003945,Columbia Rgnl Ap,17.4,1993,0.215,0.487,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/columbia-mo
+59,Providence,RI,194706,109,34,7.6,0.8,24.4,12-04,03-12,10-30,04-11,USW00014765,Providence,11.2,1938,0.737,0.414,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/providence-ri
+60,Columbus,OH,933263,103.2,33.6,10.1,2.3,24.5,12-01,03-17,10-27,04-18,USW00014821,John Glenn Intl Ap,9.2,1980,0.358,0.441,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/columbus-oh
+61,Salt Lake City,UT,217783,111.8,32.1,6.4,0.6,26,12-01,02-16,10-31,04-08,USW00024127,Salt Lake City Intl Ap,2.9,1965,0.541,0.458,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/salt-lake-city-ut
+62,West Valley City,UT,138144,111.8,32.1,6.4,0.6,26,12-01,02-16,10-31,04-08,USW00024127,Salt Lake City Intl Ap,9.9,1985,0.178,0.721,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/west-valley-city-ut
+63,West Jordan,UT,116688,111.8,32.1,6.4,0.6,26,12-01,02-16,10-31,04-08,USW00024127,Salt Lake City Intl Ap,18.9,1995,0.048,0.772,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/west-jordan-ut
+64,Stamford,CT,139134,104.7,31.5,7.2,0.8,24.7,12-06,03-11,10-31,04-12,USW00094745,Westchester Co Ap,13.4,1973,0.465,0.488,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/stamford-ct
+65,Kansas City,MO,516032,93.3,30.7,10,1.4,25.1,11-29,03-05,11-02,04-04,USW00013988,Kansas City Dwtn Ap,3.4,1969,0.515,0.554,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/kansas-city-mo
+66,Kansas City,KS,156752,93.3,30.7,10,1.4,25.1,11-29,03-05,11-02,04-04,USW00013988,Kansas City Dwtn Ap,13.2,1961,0.633,0.609,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/kansas-city-ks
+67,Provo,UT,115479,111.2,30.2,4.6,0.5,25.2,11-26,02-22,10-21,04-18,USC00427064,Provo Byu,0.5,1983,0.287,0.394,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/provo-ut
+68,New Haven,CT,137562,102.3,29.4,6.7,0.7,25.2,12-04,03-13,10-27,04-17,USW00014758,New Haven Tweed Ap,6.5,1954,0.686,0.284,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/new-haven-ct
+69,Cincinnati,OH,314915,101.6,29.3,7.9,1.5,25.8,11-28,03-10,10-25,04-16,USW00093812,Cincinnati Muni Ap Lunken Fld,8.6,1951,0.71,0.398,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/cincinnati-oh
+70,St. Louis,MO,279695,98.1,29.2,7.7,1,26.8,12-01,03-04,10-26,04-08,USW00003960,Cahokia St Louis Dwtn Ap,11.5,1938,0.819,0.453,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/saint-louis-mo
+71,Cleveland,OH,365379,91.5,28.9,7.5,1.2,26,12-13,03-10,11-12,04-08,USW00004853,Cleveland Burke Lakefront Ap,5.3,1941,0.794,0.417,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/cleveland-oh
+72,Boston,MA,673458,91.6,28.8,6.7,0.6,25.6,12-11,03-11,11-09,04-04,USW00014739,Boston,2.6,1947,0.651,0.357,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/boston-ma
+73,Cambridge,MA,121186,91.6,28.8,6.7,0.6,25.6,12-11,03-11,11-09,04-04,USW00014739,Boston,9.1,1950,0.586,0.335,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/cambridge-ma
+74,Lexington,KY,329437,89.9,26.2,7,0.9,27.8,11-30,03-09,10-28,04-13,USW00093820,Lexington Bluegrass Ap,13.4,1984,0.307,0.538,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lexington-ky
+75,Bridgeport,CT,151599,91.8,26.1,5.2,0.4,26.7,12-14,03-07,11-06,04-05,USW00094702,Igor I Sikorsky Mem Ap,6.3,1955,0.685,0.428,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/bridgeport-ct
+76,Reno,NV,281714,121.9,25.1,2.5,0.4,26.9,11-27,02-16,10-23,04-20,USW00023185,Reno Ap,8.4,1990,0.201,0.498,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/reno-nv
+77,Sparks,NV,111520,121.9,25.1,2.5,0.4,26.9,11-27,02-16,10-23,04-20,USW00023185,Reno Ap,8.7,1993,0.173,0.598,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sparks-nv
+78,Fayetteville,AR,103134,93.5,25,4.6,0.6,27.1,11-23,03-08,10-21,04-15,USW00093993,Fayetteville Drake Fld,6.8,1997,0.138,0.418,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fayetteville-ar
+79,Meridian,ID,139740,108.2,23,4.2,0.9,26.6,11-25,02-19,10-21,04-24,USW00024131,Boise Air Terminal,13.8,2007,0.024,0.746,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/meridian-id
+80,Nampa,ID,117350,108.2,23,4.2,0.9,26.6,11-25,02-19,10-21,04-24,USW00024131,Boise Air Terminal,26,2000,0.176,0.702,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/nampa-id
+81,Spokane,WA,230609,123.3,22.6,5,0.7,26.1,11-22,02-27,10-15,04-26,USW00094176,Spokane Felts Fld,8.6,1961,0.556,0.588,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/spokane-wa
+82,Paterson,NJ,160463,89,22.3,3.7,0.1,27.8,12-17,03-02,11-04,04-03,USW00094741,Teterboro Ap,10.9,1954,0.696,0.269,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/paterson-nj
+83,Louisville,KY,640796,79.9,20.4,4.3,0.4,29.4,12-08,02-28,11-03,04-03,USW00013810,Louisville Bowman Fld,7.3,1971,0.488,0.607,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/louisville-ky
+84,Newark,NJ,317303,79.9,20.1,3.4,0.2,28,12-18,03-04,11-10,04-02,USW00014734,Newark Liberty Intl Ap,4.6,1966,0.554,0.244,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/newark-nj
+85,Jersey City,NJ,302824,79.9,20.1,3.4,0.2,28,12-18,03-04,11-10,04-02,USW00014734,Newark Liberty Intl Ap,9.4,1971,0.493,0.279,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/jersey-city-nj
+86,Elizabeth,NJ,140413,79.9,20.1,3.4,0.2,28,12-18,03-04,11-10,04-02,USW00014734,Newark Liberty Intl Ap,2.7,1957,0.643,0.256,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/elizabeth-nj
+87,Clarksville,TN,185690,80.3,19.7,3.6,0.3,29.8,12-01,02-28,10-28,04-06,USW00003894,Clarksville Outlaw Ap,8.2,1997,0.148,0.556,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/clarksville-tn
+88,Philadelphia,PA,1573916,88.2,19.5,2.9,0,28.7,12-18,03-01,11-07,04-04,USW00094732,Ne Phila Ap,12.8,1949,0.756,0.518,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/philadelphia-pa
+89,Broken Arrow,OK,122756,81.4,19.5,2.5,0.2,30.3,12-08,02-22,11-04,03-30,USW00053908,Tulsa Richard L Jones Jr Ap,18.8,1994,0.076,0.72,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/broken-arrow-ok
+90,New York,NY,8478072,67.3,17.1,2.9,0.1,30.4,12-26,03-01,11-20,03-30,USW00094728,Ny City Cntrl Park,13.2,1952,0.718,0.328,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/new-york-ny
+91,Tulsa,OK,415154,71.9,16.2,2.6,0.2,30.2,12-07,02-25,11-04,03-31,USW00013968,Tulsa Intl Ap,8.1,1973,0.449,0.519,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tulsa-ok
+92,Oklahoma City,OK,712919,72.2,15.2,1.9,0.1,29.1,12-03,02-28,11-02,04-04,USW00013967,Oklahoma Cy Will Rogers World,11.8,1982,0.322,0.586,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/oklahoma-city-ok
+93,Norman,OK,131010,72.2,15.2,1.9,0.1,29.1,12-03,02-28,11-02,04-04,USW00013967,Oklahoma Cy Will Rogers World,28.4,1988,0.211,0.533,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/norman-ok
+94,Yonkers,NY,211040,61.9,14.2,2.5,0.1,31.1,12-29,02-26,11-25,03-26,USW00014732,Laguardia Ap,18.5,1958,0.692,0.462,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/yonkers-ny
+95,Nashville,TN,704963,66.3,13.7,1.8,0.1,32.1,12-10,02-20,11-03,03-31,USW00013897,Nashville Intl Ap,11,1987,0.284,0.524,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/nashville-tn
+96,Murfreesboro,TN,168387,66.3,13.7,1.8,0.1,32.1,12-10,02-20,11-03,03-31,USW00013897,Nashville Intl Ap,37.3,2002,0.108,0.524,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/murfreesboro-tn
+97,Albuquerque,NM,560326,92.8,12.7,0.7,0,27.6,12-07,02-11,11-03,04-06,USW00023050,Albuquerque Intl Ap,7.5,1982,0.283,0.618,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/albuquerque-nm
+98,Rio Rancho,NM,112524,92.8,12.7,0.7,0,27.6,12-07,02-11,11-03,04-06,USW00023050,Albuquerque Intl Ap,28.1,2000,0.036,0.822,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/rio-rancho-nm
+99,Knoxville,TN,198722,66.6,10.5,1.4,0.1,31.9,12-16,02-20,11-02,04-01,USW00013891,Knoxville Ap,17.3,1974,0.44,0.466,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/knoxville-tn
+100,Greensboro,NC,307381,68.4,10.2,1,0,31.9,12-20,02-19,11-05,03-30,USW00013723,Greensboro Ap,10.7,1985,0.299,0.505,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/greensboro-nc
+101,High Point,NC,118601,68.4,10.2,1,0,31.9,12-20,02-19,11-05,03-30,USW00013723,Greensboro Ap,12.6,1989,0.289,0.578,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/high-point-nc
+102,Alexandria,VA,159102,60.1,9.9,0.7,0,32.1,01-04,02-15,11-18,03-24,USW00013743,Washington Reagan Natl Ap,5.3,1974,0.432,0.421,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/alexandria-va
+103,Lancaster,CA,167426,67.9,9.4,0.4,0,31.8,12-03,01-21,11-01,04-03,USW00003159,Lancaster,6.3,1986,0.203,0.604,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lancaster-ca
+104,Baltimore,MD,568271,52,8.8,0.8,0,32.2,01-04,02-15,11-21,03-24,USW00093784,Maryland Sci Ctr,2.1,1947,0.758,0.475,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/baltimore-md
+105,Huntsville,AL,230402,55.6,8.4,0.7,0,35.1,12-28,02-09,11-08,03-24,USW00003856,Huntsville Intnl Ap,11.6,1985,0.314,0.583,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/huntsville-al
+106,Newport News,VA,183056,63.7,8.1,0.8,0,32,12-26,02-19,11-09,04-01,USW00093741,Newport News Intl Ap,6.7,1979,0.353,0.482,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/newport-news-va
+107,Raleigh,NC,499825,64.7,7.6,0.6,0,33.5,12-24,02-12,11-04,03-31,USW00013722,Raleigh Ap,14.4,1997,0.139,0.507,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/raleigh-nc
+108,Durham,NC,301870,64.7,7.6,0.6,0,33.5,12-24,02-12,11-04,03-31,USW00013722,Raleigh Ap,14.2,1995,0.206,0.523,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/durham-nc
+109,Cary,NC,182659,64.7,7.6,0.6,0,33.5,12-24,02-12,11-04,03-31,USW00013722,Raleigh Ap,12.9,1999,0.039,0.666,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/cary-nc
+110,Charlotte,NC,943476,58.3,7.2,0.5,0,33.7,12-20,02-13,11-03,03-30,USW00013881,Charlotte Douglas Ap,11.3,1995,0.182,0.51,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/charlotte-nc
+111,Concord,NC,112395,58.3,7.2,0.5,0,33.7,12-20,02-13,11-03,03-30,USW00013881,Charlotte Douglas Ap,34.5,1998,0.2,0.652,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/concord-nc
+112,Chattanooga,TN,191496,56.2,6.9,0.6,0,34.4,12-31,02-04,11-09,03-24,USW00013882,Chattanooga Ap,5.7,1976,0.424,0.524,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chattanooga-tn
+113,Birmingham,AL,196357,47,6.2,0.3,0,37,01-01,02-04,11-11,03-21,USW00013876,Birmingham Ap,6.4,1965,0.577,0.455,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/birmingham-al
+114,Denton,TX,165998,51.6,6.2,0.4,0,34.3,12-20,02-06,11-07,03-24,USW00003991,Denton Municpal Ap,5.5,1997,0.145,0.5,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/denton-tx
+115,Midland,TX,143687,57.8,6.2,0.3,0,34.3,12-24,01-29,11-14,03-18,USW00023023,Midland Odessa,11.5,1989,0.259,0.651,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/midland-tx
+116,Little Rock,AR,204774,50.1,6,0.3,0,32.8,12-22,02-10,11-10,03-21,USW00013963,Little Rock Ap Adams Fld,11.2,1978,0.357,0.535,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/little-rock-ar
+117,Memphis,TN,610919,44.4,5.9,0.6,0,35.4,12-31,02-04,11-16,03-16,USW00013893,Memphis Intl Ap,6.1,1970,0.502,0.449,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/memphis-tn
+118,Suffolk,VA,103105,56.1,5.9,0.6,0,32.9,01-03,02-11,11-15,03-27,USC00448192,Suffolk Lake Kilby,4.7,1996,0.217,0.707,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/suffolk-va
+119,Hampton,VA,137596,52.1,5.6,0.5,0,33.8,01-03,02-05,11-15,03-24,USW00013702,Langley Afb,6.1,1974,0.45,0.569,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/hampton-va
+120,Plano,TX,293286,47.8,5.4,0.3,0,36,12-26,01-29,11-11,03-18,USW00053914,Mckinney Muni Ap,20.8,1993,0.046,0.569,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/plano-tx
+121,Frisco,TX,235208,47.8,5.4,0.3,0,36,12-26,01-29,11-11,03-18,USW00053914,Mckinney Muni Ap,21.9,2009,0.006,0.659,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/frisco-tx
+122,McKinney,TX,227526,47.8,5.4,0.3,0,36,12-26,01-29,11-11,03-18,USW00053914,Mckinney Muni Ap,7.2,2007,0.055,0.638,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/mckinney-tx
+123,Allen,TX,113746,47.8,5.4,0.3,0,36,12-26,01-29,11-11,03-18,USW00053914,Mckinney Muni Ap,11.2,2003,0.021,0.694,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/allen-tx
+124,Virginia Beach,VA,454808,50.1,4.6,0.4,0,33.4,01-01,02-09,11-12,03-29,USW00013769,Oceana Nas,4.2,1984,0.207,0.651,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/virginia-beach-va
+125,Augusta,GA,201737,50.9,4.6,0,0,36.9,12-31,01-30,11-09,03-23,USW00003820,Augusta Bush Fld Ap,10.2,1980,0.333,0.508,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/augusta-ga
+126,Chesapeake,VA,254997,52.4,4.5,0.3,0,35.4,01-07,02-01,11-18,03-23,USW00013762,Fentress Naval Aux Fld,15.6,1989,0.192,0.744,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chesapeake-va
+127,Athens,GA,128691,46.4,4.4,0.1,0,35.7,01-02,01-31,11-10,03-23,USW00013873,Athens Ben Epps Ap,4,1987,0.253,0.407,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/athens-ga
+128,Atlanta,GA,520070,52.4,4.3,0.2,0,35.4,01-01,02-01,11-08,03-24,USW00003888,Atlanta Fulton Co Ap,9.6,1989,0.351,0.464,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/atlanta-ga
+129,Odessa,TX,119748,49.4,4.2,0.3,0,33.2,12-20,01-31,11-11,03-19,USW00003031,Odessa Schlemeyer Fld,6.4,1980,0.362,0.598,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/odessa-tx
+130,Tuscaloosa,AL,114288,48.2,3.5,0.1,0,37.6,01-05,01-29,11-12,03-16,USW00093806,Tuscaloosa Ap Asos,8.5,1988,0.252,0.429,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tuscaloosa-al
+131,Fort Worth,TX,1008106,30.1,3.1,0,0,38.8,01-05,01-25,11-24,03-05,USW00093904,Ft Worth Meacham Fld Naaf,3.9,1994,0.253,0.57,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fort-worth-tx
+132,Hillsboro,OR,110337,64.2,2.9,0.5,0,33.5,12-14,01-09,10-23,04-16,USW00094261,Portland-Hillsboro Ap,2.8,1997,0.124,0.502,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/hillsboro-or
+133,Killeen,TX,160616,31.1,2.7,0,0,38,01-03,01-30,11-17,03-14,USC00414792,Killeen,4,1996,0.123,0.495,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/killeen-tx
+134,Arlington,TX,403672,35.6,2.6,0.1,0,38.5,01-02,01-20,11-21,03-09,USW00053907,Arlington Muni Ap,5.5,1986,0.15,0.543,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/arlington-tx
+135,Grand Prairie,TX,207331,35.6,2.6,0.1,0,38.5,01-02,01-20,11-21,03-09,USW00053907,Arlington Muni Ap,7.6,1992,0.174,0.587,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/grand-prairie-tx
+136,Eugene,OR,178786,51.8,2.6,0.4,0.1,34.7,12-19,01-05,10-23,04-11,USW00024221,Eugene-Mahlon Sweet Fld,11.5,1980,0.313,0.479,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/eugene-or
+137,Irving,TX,258060,29.2,2.5,0,0,38.2,01-04,01-24,11-24,03-08,USW00003927,Dal-Ftw Wscmo Ap,6.6,1986,0.235,0.381,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/irving-tx
+138,Norfolk,VA,231105,32.5,2.5,0.1,0,35.8,01-11,01-31,11-26,03-16,USW00013750,Norfolk Nas,4.3,1964,0.572,0.463,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/norfolk-va
+139,Palmdale,CA,162536,53.7,2.5,0,0,33.5,12-21,12-31,11-15,03-18,USW00023182,Palmdale Ap,4.7,1989,0.115,0.662,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/palmdale-ca
+140,Lewisville,TX,135983,29.2,2.5,0,0,38.2,01-04,01-24,11-24,03-08,USW00003927,Dal-Ftw Wscmo Ap,17.6,1997,0.054,0.463,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/lewisville-tx
+141,Carrollton,TX,135456,29.2,2.5,0,0,38.2,01-04,01-24,11-24,03-08,USW00003927,Dal-Ftw Wscmo Ap,15.3,1988,0.082,0.585,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/carrollton-tx
+142,Salem,OR,180406,49.4,2.4,0.1,0,35.6,12-19,12-31,11-01,04-03,USW00024232,Salem Ap (Mcnary Field),2.7,1980,0.322,0.559,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/salem-or
+143,Waco,TX,146608,34.1,2.2,0.1,0,37.9,01-03,01-26,11-15,03-15,USW00013959,Waco Rgnl Ap,7.6,1979,0.389,0.494,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/waco-tx
+144,Victorville,CA,140721,53.7,2.1,0.1,0,33.9,12-21,01-03,11-11,03-18,USC00049325,Victorville,5.2,1994,0.111,0.606,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/victorville-ca
+145,Jackson,MS,141449,31.6,2,0,0,39.2,01-06,01-21,11-19,03-06,USW00013927,Jackson Hawkins Fld,2.5,1969,0.513,0.486,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/jackson-ms
+146,Columbia,SC,144788,33.3,1.8,0,0,38.6,01-10,01-22,11-19,03-13,USW00053867,Columbia Owens Dwtn Ap,11.1,1980,0.403,0.455,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/columbia-sc
+147,Tyler,TX,112219,29.1,1.8,0,0,39.3,01-05,01-17,11-22,03-08,USW00013972,Tyler Pounds Fld,10.3,1978,0.37,0.554,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tyler-tx
+148,Dallas,TX,1326087,23.1,1.6,0,0,39.9,01-07,01-20,11-29,03-02,USW00013960,Dallas Faa Ap,8.2,1981,0.335,0.424,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/dallas-tx
+149,Garland,TX,250431,23.1,1.6,0,0,39.9,01-07,01-20,11-29,03-02,USW00013960,Dallas Faa Ap,20.8,1978,0.273,0.616,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/garland-tx
+150,Columbus,GA,201830,28,1.6,0,0,40.1,01-10,01-24,11-23,03-05,USW00093842,Columbus Metro Ap,6.3,1978,0.38,0.508,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/columbus-ga
+151,Shreveport,LA,176578,29.5,1.6,0,0,39.1,01-05,01-19,11-18,03-09,USW00013957,Shreveport,5,1973,0.437,0.533,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/shreveport-la
+152,Bellevue,WA,154377,30.4,1.6,0,0,36.9,12-14,12-24,11-16,03-13,USW00094248,Renton Muni Ap,12.2,1982,0.295,0.52,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/bellevue-wa
+153,Mesquite,TX,150140,23.1,1.6,0,0,39.9,01-07,01-20,11-29,03-02,USW00013960,Dallas Faa Ap,25.1,1983,0.243,0.628,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/mesquite-tx
+154,Richardson,TX,118221,23.1,1.6,0,0,39.9,01-07,01-20,11-29,03-02,USW00013960,Dallas Faa Ap,19.1,1986,0.239,0.507,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/richardson-tx
+155,Everett,WA,113011,28.8,1.6,0,0,36.5,12-21,01-01,11-17,03-09,USW00024222,Everett Snohomish Co Ap,8.4,1981,0.368,0.49,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/everett-wa
+156,Renton,WA,105543,30.4,1.6,0,0,36.9,12-14,12-24,11-16,03-13,USW00094248,Renton Muni Ap,2.3,1988,0.27,0.544,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/renton-wa
+157,Seattle,WA,780995,29.8,1.5,0,0,36.6,12-19,12-27,11-17,03-13,USW00024234,Seattle Boeing Fld,8.7,1976,0.458,0.437,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/seattle-wa
+158,Portland,OR,635749,31.7,1.3,0,0,36.4,12-25,01-01,11-19,03-13,USW00024229,Portland Intl Ap,7.3,1966,0.533,0.52,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/portland-or
+159,Vancouver,WA,198992,31.7,1.3,0,0,36.4,12-25,01-01,11-19,03-13,USW00024229,Portland Intl Ap,4.7,1988,0.221,0.508,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/vancouver-wa
+160,North Charleston,SC,126005,22.4,1.1,0,0,40.7,01-08,01-18,11-27,03-07,USW00013880,Charleston Intl Ap,3.1,1996,0.224,0.498,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/north-charleston-sc
+161,Gresham,OR,111507,28.2,1.1,0,0,37.4,01-01,01-10,11-20,03-16,USW00024242,Portland Troutdale Ap,6,1981,0.233,0.558,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/gresham-or
+162,Kent,WA,136588,25.2,1,0,0,37.5,12-16,12-18,11-23,03-02,USW00024233,Seattle Tacoma Ap,9.9,1985,0.218,0.572,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/kent-wa
+163,Federal Way,WA,100252,25.2,1,0,0,37.5,12-16,12-18,11-23,03-02,USW00024233,Seattle Tacoma Ap,14.9,1984,0.197,0.553,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/federal-way-wa
+164,College Station,TX,128023,16.1,0.7,0,0,43.1,01-07,01-14,11-30,02-27,USW00003904,College Stn Easterwood Fld,6.4,1999,0.06,0.354,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/college-station-tx
+165,New Braunfels,TX,116477,19.5,0.7,0,0,41.9,01-05,01-12,11-26,03-01,USW00012971,Austin San Antonio,8.4,2006,0.115,0.653,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/new-braunfels-tx
+166,Conroe,TX,114581,27,0.7,0,0,41.1,01-08,01-16,11-19,03-11,USW00053902,Conroe Montgomery Co Ap,7.4,2006,0.078,0.545,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/conroe-tx
+167,Baton Rouge,LA,220907,18.4,0.6,0,0,43.4,01-08,01-14,11-26,02-25,USW00013970,Baton Rouge Metro Ap,10.9,1976,0.389,0.478,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/baton-rouge-la
+168,Tacoma,WA,228202,21.4,0.5,0,0,36.4,12-24,01-01,11-21,03-11,USW00094274,Tacoma Narrows Ap,8.9,1967,0.524,0.558,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tacoma-wa
+169,Vallejo,CA,123475,33.9,0.5,0,0,38.6,12-21,12-28,11-21,03-05,USW00093227,Napa Co Ap,11.3,1975,0.412,0.574,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/vallejo-ca
+170,San Antonio,TX,1526656,14,0.4,0,0,42.8,01-06,01-11,11-28,02-26,USW00012921,San Antonio Intl Ap,9.9,1985,0.292,0.522,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-antonio-tx
+171,Austin,TX,993588,11.9,0.3,0,0,43.7,01-15,01-19,12-03,02-20,USW00013958,Austin-Camp Mabry,2.5,1994,0.15,0.434,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/austin-tx
+172,Round Rock,TX,135359,11.9,0.3,0,0,43.7,01-15,01-19,12-03,02-20,USW00013958,Austin-Camp Mabry,24.6,2002,0.029,0.555,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/round-rock-tx
+173,Fairfield,CA,122646,20.7,0.3,0,0,38.4,,,11-28,02-18,USW00093241,Vacaville/Nut Tree Ap Asos,14.4,1986,0.211,0.613,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fairfield-ca
+174,Vacaville,CA,103994,20.7,0.3,0,0,38.4,,,11-28,02-18,USW00093241,Vacaville/Nut Tree Ap Asos,2.3,1985,0.167,0.675,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/vacaville-ca
+175,Hesperia,CA,101836,32.1,0.3,0,0,36.9,12-31,12-31,12-01,02-28,USC00043937,Hesperia 2E,5.2,1988,0.113,0.672,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/hesperia-ca
+176,Georgetown,TX,101344,11.9,0.3,0,0,43.7,01-15,01-19,12-03,02-20,USW00013958,Austin-Camp Mabry,39.1,2008,0.047,0.695,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/georgetown-tx
+177,Escondido,CA,148847,40.2,0.2,0,0,36.7,,,11-23,03-19,USW00053120,Ramona Ap,18.1,1981,0.221,0.534,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/escondido-ca
+178,Sugar Land,TX,109851,10.1,0.2,0,0,47.1,,,12-11,02-02,USW00012977,Houston Sugarland Mem,3.8,1994,0.038,0.803,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sugar-land-tx
+179,New Orleans,LA,362701,2.3,0.1,0,0,49.1,,,01-05,01-22,USW00053917,New Orleans Lakefront Ap,9.1,1960,0.605,0.512,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/new-orleans-la
+180,Stockton,CA,324975,18.9,0.1,0,0,39.6,,,12-01,02-06,USW00023237,Stockton Ap,12,1980,0.317,0.539,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/stockton-ca
+181,Moreno Valley,CA,213919,24.7,0.1,0,0,37.4,,,,,USW00023119,March Afb,4.8,1988,0.075,0.633,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/moreno-valley-ca
+182,Santa Rosa,CA,177524,31.1,0.1,0,0,37.9,,,11-20,03-02,USW00023213,Santa Rosa Sonoma Co Ap,11.2,1980,0.292,0.567,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/santa-rosa-ca
+183,Charleston,SC,157665,6.1,0.1,0,0,45.5,,,12-30,02-04,USW00013782,Dwtn Charleston,7.5,1995,0.269,0.556,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/charleston-sc
+184,Menifee,CA,117041,24.7,0.1,0,0,37.4,,,,,USW00023119,March Afb,24.1,2001,0.105,0.802,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/menifee-ca
+185,Murrieta,CA,112539,14.9,0.1,0,0,40,,,12-08,02-16,USW00003154,Camp Pendleton Mcas,33.6,2000,0.023,0.695,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/murrieta-ca
+186,Temecula,CA,112431,14.9,0.1,0,0,40,,,12-08,02-16,USW00003154,Camp Pendleton Mcas,29.5,1998,0.022,0.68,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/temecula-ca
+187,Tracy,CA,100136,18.9,0.1,0,0,39.6,,,12-01,02-06,USW00023237,Stockton Ap,26.8,1995,0.167,0.65,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tracy-ca
+188,Los Angeles,CA,3878704,0,0,0,0,48.5,,,,,USW00093197,Santa Monica Muni Ap,3.4,1965,0.567,0.36,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/los-angeles-ca
+189,Houston,TX,2390125,4.2,0,0,0,48.1,,,12-28,01-30,USW00012918,Houston William P Hobby Ap,18.7,1982,0.285,0.421,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/houston-tx
+190,Phoenix,AZ,1673164,2.6,0,0,0,44.3,,,12-25,01-08,USW00003184,Phoenix Deer Valley Muni Ap,13.3,1985,0.229,0.573,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/phoenix-az
+191,San Diego,CA,1404452,0.2,0,0,0,46,,,,,USW00003131,San Diego Montgomery Fld,0.2,1979,0.324,0.473,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-diego-ca
+192,San Jose,CA,997368,3.2,0,0,0,42.5,,,12-22,01-12,USW00023293,San Jose,12,1976,0.371,0.558,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-jose-ca
+193,San Francisco,CA,827526,1.2,0,0,0,46.1,,,12-25,12-30,USC00047767,San Francisco Oceanside,46.3,1946,0.693,0.382,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-francisco-ca
+194,Las Vegas,NV,678922,10.7,0,0,0,40,,,12-10,01-24,USW00053123,Las Vegas Air Terminal,6.7,1994,0.128,0.566,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/las-vegas-nv
+195,Sacramento,CA,535798,4,0,0,0,41.8,,,12-16,01-12,USW00023271,Sacramento 5 Ese,4.5,1977,0.406,0.517,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sacramento-ca
+196,Mesa,AZ,517151,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,26.8,1989,0.098,0.644,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/mesa-az
+197,Long Beach,CA,450901,0.1,0,0,0,47.3,,,,,USW00023129,Long Beach Daugherty Ap,3.9,1959,0.648,0.412,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/long-beach-ca
+198,Oakland,CA,443554,2.6,0,0,0,43,,,12-23,01-07,USW00023230,Oakland Intl Ap,5.8,1953,0.667,0.423,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/oakland-ca
+199,Bakersfield,CA,417468,9.9,0,0,0,41.1,,,12-15,01-17,USW00023155,Bakersfield Ap,9.1,1990,0.202,0.606,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/bakersfield-ca
+200,Tampa,FL,414547,0.8,0,0,0,54.7,,,01-12,01-20,USW00012842,Tampa Intl Ap,6,1985,0.344,0.503,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tampa-fl
+201,Henderson,NV,350039,9.8,0,0,0,41.4,,,12-15,01-20,USW00023169,Mccarran Intl Ap,14.1,2001,0.031,0.661,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/henderson-nv
+202,Anaheim,CA,344561,11.4,0,0,0,41.7,,,12-19,01-17,USW00003179,Chino Ap,18.2,1973,0.42,0.462,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/anaheim-ca
+203,Orlando,FL,334854,1.6,0,0,0,51.6,,,01-10,01-25,USW00012815,Orlando Intl Ap,6.9,1992,0.204,0.395,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/orlando-fl
+204,Riverside,CA,323757,3.5,0,0,0,43.7,,,12-30,01-09,USW00003171,Riverside Muni Ap,4.2,1976,0.385,0.568,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/riverside-ca
+205,Irvine,CA,318683,0,0,0,0,49,,,,,USW00093184,Santa Ana John Wayne Ap,8.9,2002,0.043,0.445,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/irvine-ca
+206,Santa Ana,CA,316184,0,0,0,0,49,,,,,USW00093184,Santa Ana John Wayne Ap,6.5,1969,0.513,0.446,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/santa-ana-ca
+207,North Las Vegas,NV,294034,10.7,0,0,0,40,,,12-10,01-24,USW00053123,Las Vegas Air Terminal,12.8,2003,0.078,0.636,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/north-las-vegas-nv
+208,Gilbert,AZ,288790,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,27.5,2003,0.011,0.731,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/gilbert-az
+209,Chandler,AZ,281231,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,21.4,1997,0.033,0.65,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chandler-az
+210,Chula Vista,CA,278546,0.7,0,0,0,44.5,,,12-31,01-06,USW00003178,San Diego Brown Fld,6.1,1987,0.283,0.598,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chula-vista-ca
+211,St. Petersburg,FL,267102,0.1,0,0,0,57.3,,,,,USW00092806,St Petersburg Albert Whitted A,1.9,1969,0.509,0.628,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/saint-petersburg-fl
+212,Glendale,AZ,258143,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,20.9,1986,0.119,0.572,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/glendale-az
+213,Scottsdale,AZ,246170,2.9,0,0,0,43.9,,,12-26,01-06,USW00003192,Scottsdale Muni Ap,9.8,1991,0.152,0.67,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/scottsdale-az
+214,Cape Coral,FL,233025,0.1,0,0,0,56.1,,,01-13,01-16,USW00012835,Ft Myers Page Fld Ap,15,2000,0.049,0.772,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/cape-coral-fl
+215,Santa Clarita,CA,229159,0.7,0,0,0,45.8,,,12-30,12-31,USW00023130,Van Nuys Ap,22.7,1987,0.163,0.718,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/santa-clarita-ca
+216,Fremont,CA,228192,2.4,0,0,0,43,,,12-23,01-06,USW00023244,Moffett Fed Airfield,13.7,1979,0.301,0.608,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fremont-ca
+217,San Bernardino,CA,224775,3.5,0,0,0,43.7,,,12-30,01-09,USW00003171,Riverside Muni Ap,24.6,1973,0.457,0.5,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-bernardino-ca
+218,Modesto,CA,220592,12.4,0,0,0,39.7,,,12-05,01-31,USW00023258,Modesto Ap,4.4,1978,0.319,0.589,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/modesto-ca
+219,Fontana,CA,218455,1.7,0,0,0,44.8,,,12-30,01-04,USW00003102,Ontario Intl Ap,12.2,1989,0.19,0.668,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fontana-ca
+220,Oxnard,CA,200616,0.3,0,0,0,46.9,,,,,USW00093110,Oxnard Ventura Co Ap,0.3,1977,0.359,0.544,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/oxnard-ca
+221,Peoria,AZ,199924,2.6,0,0,0,44.3,,,12-25,01-08,USW00003184,Phoenix Deer Valley Muni Ap,24.8,1999,0.026,0.76,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/peoria-az
+222,Huntington Beach,CA,193151,0,0,0,0,49,,,,,USW00093184,Santa Ana John Wayne Ap,12.8,1974,0.391,0.554,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/huntington-beach-ca
+223,Brownsville,TX,191967,1,0,0,0,54.9,,,01-02,01-06,USW00012919,Brownsville,9.4,1995,0.151,0.617,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/brownsville-tx
+224,Tempe,AZ,190114,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,8,1984,0.17,0.423,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/tempe-az
+225,Glendale,CA,187823,0.4,0,0,0,45.3,,,12-28,12-31,USW00023152,Burbank Glendale Pasadena Ap,11.2,1966,0.551,0.352,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/glendale-ca
+226,Ontario,CA,185285,1.7,0,0,0,44.8,,,12-30,01-04,USW00003102,Ontario Intl Ap,3.1,1980,0.315,0.58,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/ontario-ca
+227,Elk Grove,CA,182797,15.4,0,0,0,39.7,,,12-02,02-02,USW00023232,Sacramento Ap Asos,14.1,2000,0.037,0.738,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/elk-grove-ca
+228,Rancho Cucamonga,CA,176675,1.7,0,0,0,44.8,,,12-30,01-04,USW00003102,Ontario Intl Ap,8.6,1988,0.096,0.623,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/rancho-cucamonga-ca
+229,Garden Grove,CA,172361,0.3,0,0,0,46.8,,,,,USW00003166,Fullerton Muni Ap,10.6,1965,0.614,0.531,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/garden-grove-ca
+230,Oceanside,CA,170941,8.1,0,0,0,40.8,,,12-11,01-23,USW00053121,Oceanside Muni Ap,4.1,1984,0.169,0.583,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/oceanside-ca
+231,Surprise,AZ,167564,2.6,0,0,0,44.3,,,12-25,01-08,USW00003184,Phoenix Deer Valley Muni Ap,35.8,2005,0.015,0.791,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/surprise-az
+232,Corona,CA,161540,11.4,0,0,0,41.7,,,12-19,01-17,USW00003179,Chino Ap,13.8,1991,0.14,0.638,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/corona-ca
+233,Hayward,CA,158440,1.1,0,0,0,43.7,,,12-25,01-02,USW00093228,Hayward Air Terminal,3.9,1972,0.462,0.58,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/hayward-ca
+234,Sunnyvale,CA,156792,2.4,0,0,0,43,,,12-23,01-06,USW00023244,Moffett Fed Airfield,2.9,1976,0.401,0.438,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/sunnyvale-ca
+235,Pasadena,TX,149617,4.2,0,0,0,48.1,,,12-28,01-30,USW00012918,Houston William P Hobby Ap,12.7,1977,0.366,0.545,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pasadena-tx
+236,McAllen,TX,148782,0.8,0,0,0,54.6,,,01-03,01-09,USW00012959,Mcallen Miller Intl Ap,5.1,1995,0.102,0.595,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/mcallen-tx
+237,Pomona,CA,147966,11.4,0,0,0,41.7,,,12-19,01-17,USW00003179,Chino Ap,15.6,1967,0.548,0.54,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pomona-ca
+238,Fullerton,CA,140054,0.3,0,0,0,46.8,,,,,USW00003166,Fullerton Muni Ap,5.5,1969,0.512,0.518,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/fullerton-ca
+239,Torrance,CA,139576,0.6,0,0,0,47,,,01-05,01-09,USW00003122,Torrance Ap,3.5,1964,0.675,0.55,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/torrance-ca
+240,Orange,CA,137941,0,0,0,0,49,,,,,USW00093184,Santa Ana John Wayne Ap,11.9,1973,0.45,0.567,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/orange-ca
+241,Pasadena,CA,137195,0,0,0,0,49,,,,,USW00093134,Los Angeles Downtown/Usc,20.8,1961,0.6,0.425,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pasadena-ca
+242,Santa Clara,CA,133132,3.2,0,0,0,42.5,,,12-22,01-12,USW00023293,San Jose,3.9,1974,0.446,0.408,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/santa-clara-ca
+243,Pearland,TX,129620,5.7,0,0,0,48,,,12-27,01-31,USW00012975,Houston Clover Fld,8.8,2003,0.041,0.762,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/pearland-tx
+244,Simi Valley,CA,125778,0.7,0,0,0,45.8,,,12-30,12-31,USW00023130,Van Nuys Ap,24.4,1980,0.298,0.729,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/simi-valley-ca
+245,Thousand Oaks,CA,124229,1.2,0,0,0,44.8,,,12-28,12-31,USW00023136,Camarillo Ap,19.7,1978,0.239,0.708,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/thousand-oaks-ca
+246,Concord,CA,124016,8.5,0,0,0,41.9,,,12-14,01-09,USW00023254,Concord Buchanan Fld,5,1970,0.489,0.616,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/concord-ca
+247,Berkeley,CA,121749,0,0,0,0,47.2,,,,,USW00023272,San Francisco Dwtn,15.4,1944,0.737,0.442,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/berkeley-ca
+248,League City,TX,118456,5.7,0,0,0,48,,,12-27,01-31,USW00012975,Houston Clover Fld,13.3,2003,0.061,0.747,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/league-city-tx
+249,Antioch,CA,118453,8.5,0,0,0,41.9,,,12-14,01-09,USW00023254,Concord Buchanan Fld,22.5,1985,0.229,0.636,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/antioch-ca
+250,Goodyear,AZ,118186,0.6,0,0,0,46.8,,,01-03,01-05,USW00023183,Phoenix Ap,38.9,2007,0.025,0.777,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/goodyear-az
+251,Clearwater,FL,116811,0.4,0,0,0,54.5,,,01-14,01-17,USW00012873,St Petersburg Clearwater Intl,11.2,1978,0.292,0.586,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/clearwater-fl
+252,Richmond,CA,115353,0,0,0,0,47.2,,,,,USW00023272,San Francisco Dwtn,21,1966,0.541,0.547,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/richmond-ca
+253,Buckeye,AZ,114334,7.1,0,0,0,43.6,,,12-24,01-07,USC00024977,Litchfield Park,26.9,2011,0.025,0.86,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/buckeye-az
+254,Carlsbad,CA,113575,0,0,0,0,47.9,,,,,USW00003177,Carlsbad Mcclellan Palomar Ap,0.7,1989,0.099,0.629,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/carlsbad-ca
+255,Downey,CA,109368,0.1,0,0,0,47.3,,,,,USW00023129,Long Beach Daugherty Ap,14.2,1959,0.7,0.511,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/downey-ca
+256,Costa Mesa,CA,109131,0,0,0,0,49,,,,,USW00093184,Santa Ana John Wayne Ap,4.4,1972,0.465,0.396,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/costa-mesa-ca
+257,Edinburg,TX,108733,0.8,0,0,0,54.6,,,01-03,01-09,USW00012959,Mcallen Miller Intl Ap,17.9,2003,0.066,0.533,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/edinburg-tx
+258,Jurupa Valley,CA,108154,3.5,0,0,0,43.7,,,12-30,01-09,USW00003171,Riverside Muni Ap,6.3,1979,0.326,0.701,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/jurupa-valley-ca
+259,West Covina,CA,106920,0.3,0,0,0,46.8,,,,,USW00003166,Fullerton Muni Ap,21.6,1967,0.536,0.603,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/west-covina-ca
+260,Rialto,CA,104918,1.7,0,0,0,44.8,,,12-30,01-04,USW00003102,Ontario Intl Ap,18.7,1982,0.283,0.662,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/rialto-ca
+261,El Monte,CA,104639,0.3,0,0,0,46.8,,,,,USW00003166,Fullerton Muni Ap,22.9,1965,0.579,0.402,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/el-monte-ca
+262,Yuma,AZ,103559,0.1,0,0,0,48.3,,,,,USW00003145,Yuma Mcas,17.3,1990,0.201,0.668,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/yuma-az
+263,Burbank,CA,103533,0.4,0,0,0,45.3,,,12-28,12-31,USW00023152,Burbank Glendale Pasadena Ap,3.8,1959,0.62,0.433,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/burbank-ca
+264,El Cajon,CA,103291,0.2,0,0,0,46,,,,,USW00003131,San Diego Montgomery Fld,16.6,1974,0.39,0.415,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/el-cajon-ca
+265,San Mateo,CA,103006,0.2,0,0,0,45.1,,,12-26,12-29,USW00023234,San Francisco Intl Ap,8.2,1965,0.569,0.499,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/san-mateo-ca
+266,Chico,CA,102911,11,0,0,0,40.6,,,12-07,01-29,USW00093210,Oroville Muni Ap,33.9,1983,0.277,0.434,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/chico-ca
+267,Inglewood,CA,102774,0,0,0,0,49.6,,,,,USW00003167,Hawthorne Muni Ap,3.8,1960,0.657,0.362,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/inglewood-ca
+268,Daly City,CA,101418,0,0,0,0,47.2,,,,,USW00023272,San Francisco Dwtn,8.4,1965,0.586,0.602,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/daly-city-ca
+269,Deltona,FL,100513,2.3,0,0,0,51.5,,,01-09,01-24,USW00012854,Orlando Sanford Ap,14.3,1988,0.08,0.802,2026-11-30,https://waterdamagerepair.now/water-damage-restoration/deltona-fl
