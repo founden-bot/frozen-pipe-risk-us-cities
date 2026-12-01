@@ -1,0 +1,30 @@
+# Frozen pipe risk in 269 US cities
+
+How often each US city of 100,000 people or more gets cold enough to freeze and burst pipes, and how old its homes are.
+
+Pipes in unheated spaces (attics, crawl spaces, garages, outside walls) are most at risk when the temperature drops below 20°F (State Farm). Older homes more often have uninsulated runs. This table puts both facts side by side for 269 cities.
+
+| Column | What it is | Source |
+| --- | --- | --- |
+| `freeze_rank` | Rank by nights a year below 20°F, coldest first | Computed |
+| `nights_below_32f`, `nights_below_20f`, `nights_below_10f`, `nights_below_0f` | Average nights a year whose low falls below that temperature | NOAA NCEI U.S. Climate Normals 1991-2020 |
+| `avg_winter_low_f` | Average December to February low | NOAA NCEI U.S. Climate Normals 1991-2020 |
+| `noaa_station_id`, `noaa_station_name`, `station_distance_km` | The nearest station with normals (a first-order airport station within 40 km where one exists) and its distance from the city | NOAA NCEI |
+| `median_year_built`, `share_homes_built_before_1970`, `share_owner_occupied` | Housing facts for the city (place) | Census Bureau, American Community Survey 2020-2024 5-year estimates |
+| `population` | City population | Census Bureau, Vintage 2024 estimates |
+| `facts_read_on` | The day the figures were read from their sources | |
+| `page` | The city's page, with its water damage costs and what to do first | |
+
+The same table, ranked and linked to each city: https://waterdamagerepair.now/frozen-pipes
+
+How the cities were chosen and every source: https://waterdamagerepair.now/methodology
+
+## License
+
+CC BY 4.0. Reuse it freely, with credit to WaterDamageRepair.Now and a link to https://waterdamagerepair.now/frozen-pipes.
+
+## Who publishes it
+
+WaterDamageRepair.Now is a cost guide for emergency home restoration in US cities: what water, fire, sewage and mold damage costs to fix, what homeowners insurance usually covers, and what to do in the first hour. It is not a contractor; restoration companies and the services that connect callers to them pay it for calls from its pages.
+
+The file is rebuilt when the sources publish new figures (a new ACS year, new climate normals).
