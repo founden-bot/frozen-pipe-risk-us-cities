@@ -2,7 +2,7 @@
 
 How often each US city of 100,000 people or more gets cold enough to freeze and burst pipes, when its hard-freeze season usually starts and ends, and how old its homes are. One row per city: [`frozen-pipe-risk-us-cities.csv`](frozen-pipe-risk-us-cities.csv).
 
-Pipes in unheated spaces (attics, crawl spaces, garages, outside walls) are most at risk when the temperature drops below 20°F (State Farm). This table puts each city's hard-freeze nights, its freeze season and its housing age side by side.
+Pipes in uninsulated spaces (attics, crawl spaces, outside walls) are most at risk when the temperature drops below 20°F (State Farm). This table puts each city's hard-freeze nights, its freeze season and its housing age side by side.
 
 | Column | What it is | Source |
 | --- | --- | --- |
@@ -22,6 +22,9 @@ The same table, ranked and linked to each city: https://waterdamagerepair.now/fr
 What the table shows (first hard-freeze dates, the longest seasons, where the oldest homes meet the most hard freezes): https://waterdamagerepair.now/blog/hard-freeze-dates-us-cities
 
 How the cities were chosen and every source: https://waterdamagerepair.now/methodology
+
+
+The newer, larger table (2,142 US cities and towns, every place of 25,000 people or more and each other county's largest town, with FEMA flood claims by state) is at https://github.com/founden-bot/us-water-damage-freeze-data.
 
 ## License
 
